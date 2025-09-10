@@ -157,13 +157,9 @@ const About = ({ setShowAbout }) => {
               <span>👨‍💻</span>
             </div>
             <div className="profile-info">
-              <h3>Ankit Kumar</h3>
+              <h3>Akanksha Singh</h3>
               <p className="title">Machine Learning Engineer & AI Enthusiast</p>
-              <div className="social-links">
-                <a href="#" className="social-link">GitHub</a>
-                <a href="#" className="social-link">LinkedIn</a>
-                <a href="#" className="social-link">Twitter</a>
-              </div>
+          
             </div>
           </div>
           
